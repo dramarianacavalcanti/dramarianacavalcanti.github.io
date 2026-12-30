@@ -244,7 +244,7 @@ h2{margin:0;font-family:var(--f-title);font-weight:500;font-size:20px;line-heigh
   const $ = s => document.querySelector(s);
   const hasGsap = typeof window.gsap !== "undefined";
   const anim = hasGsap && !matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const PASTA_BINS = "marca-arquivos/";
+  const PASTA_BINS = "";   // os .bin ficam na raiz do site (como foram para o GitHub)
   let data = null, key = null, urls = [];
 
   /* ---------- aviso ---------- */
